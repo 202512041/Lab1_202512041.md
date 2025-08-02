@@ -1,0 +1,1 @@
+grep "Thursday,12:00-12:50" timetable.csv | cut -d ',' -f1,2,3,4 | grep "$1"
